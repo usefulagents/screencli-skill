@@ -58,7 +58,7 @@ The URL and prompt are required. If omitted, the CLI prompts interactively.
 | Flag | Default | Description |
 |------|---------|-------------|
 | `-p, --prompt <text>` | *(required)* | Instructions for the AI agent |
-| `--background <name>` | auto | Override gradient: `midnight`, `ember`, `forest`, `nebula`, `slate`, `copper`, `none` |
+| `--background <name>` | auto | Override gradient: `midnight`, `ember`, `forest`, `nebula`, `slate`, `copper` |
 | `--viewport <WxH>` | `1920x1080` | Browser viewport dimensions |
 | `--login` | off | Open browser for manual login before AI takes over |
 | `--auth <name>` | — | Save/load auth state by name |
@@ -169,7 +169,7 @@ All recordings get automatic post-processing:
 - **Click highlights** — visual pulse on each click
 - **Cursor trail** — smooth cursor movement overlay
 
-Toggle effects off with `--no-zoom`, `--no-highlight`, `--no-cursor`, `--background none`.
+Toggle individual effects off with `--no-zoom`, `--no-highlight`, `--no-cursor`.
 
 See [references/effects.md](references/effects.md) for gradient colors and the full effects pipeline.
 
