@@ -64,7 +64,6 @@ The URL and prompt are required. If omitted, the CLI prompts interactively.
 | `--auth <name>` | — | Save/load auth state by name |
 | `--local` | off | Skip cloud upload |
 | `--unlisted` | off | Upload as unlisted (not on public profile) |
-| `--no-headless` | off | Show the browser window during recording |
 | `--max-steps <n>` | `50` | Maximum agent iterations |
 | `--padding <percent>` | `8` | Background padding (0-50%) |
 | `--corner-radius <px>` | `12` | Video corner radius |
