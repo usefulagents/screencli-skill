@@ -5,7 +5,7 @@ Skill package for [screencli](https://screencli.sh) — AI-driven screen recordi
 ## Install
 
 ```bash
-npx skills add danleshem-hb/screencli-skill
+npx skills add usefulagents/screencli-skill
 ```
 
 This installs the skill into your AI coding agent (Claude Code, Cursor, Windsurf, Cline, etc.), enabling it to record polished browser demos on your behalf.

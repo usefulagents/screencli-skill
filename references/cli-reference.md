@@ -22,7 +22,7 @@ npx screencli record [url] -p "<prompt>" [options]
 | `--slow-mo <ms>` | number | `0` | Extra delay between actions (ms) |
 | `--max-steps <n>` | number | `50` | Maximum agent iterations |
 | `-v, --verbose` | flag | off | Debug logging |
-| `--background <name>` | choice | `aurora` | Gradient: `aurora`, `sunset`, `ocean`, `lavender`, `mint`, `ember`, `none` |
+| `--background <name>` | choice | auto | Override gradient: `midnight`, `ember`, `forest`, `nebula`, `slate`, `copper`, `none` |
 | `--no-background` | flag | — | Alias for `--background none` |
 | `--padding <percent>` | number | `8` | Background padding (0-50%) |
 | `--corner-radius <px>` | number | `12` | Corner radius in pixels |

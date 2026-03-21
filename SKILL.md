@@ -17,6 +17,22 @@ metadata:
 
 screencli records an AI-driven browser session and produces a polished MP4 with gradient backgrounds, auto-zoom, click highlights, and cursor trails. The AI agent navigates the target URL following your prompt instructions, then the recording is composed with effects and auto-uploaded to screencli.sh with a shareable link. No video editing needed.
 
+## When to Use This Skill
+
+Use this skill when the user asks to:
+
+- **Record a demo or walkthrough** of a web app, feature, or workflow
+- **Create a screencast or video** showing how something works in a browser
+- **Generate a shareable link** to a screen recording
+- **Make a GIF or video** for a README, PR, docs, or social media
+- **Record a before/after** to show a UI change or bug fix
+- **Demo a deploy or staging environment** visually
+
+Do **not** use this skill for:
+- Screenshots (use a screenshot tool instead)
+- Non-browser tasks (terminal recordings, desktop apps)
+- Editing existing videos
+
 ## Quick Start
 
 Record a demo and get a shareable link:
@@ -42,7 +58,7 @@ The URL and prompt are required. If omitted, the CLI prompts interactively.
 | Flag | Default | Description |
 |------|---------|-------------|
 | `-p, --prompt <text>` | *(required)* | Instructions for the AI agent |
-| `--background <name>` | `aurora` | Gradient: `aurora`, `sunset`, `ocean`, `lavender`, `mint`, `ember`, `none` |
+| `--background <name>` | auto | Override gradient: `midnight`, `ember`, `forest`, `nebula`, `slate`, `copper`, `none` |
 | `--viewport <WxH>` | `1920x1080` | Browser viewport dimensions |
 | `--login` | off | Open browser for manual login before AI takes over |
 | `--auth <name>` | — | Save/load auth state by name |
@@ -64,12 +80,6 @@ The URL and prompt are required. If omitted, the CLI prompts interactively.
 
 ```
 npx screencli record https://myapp.com -p "Navigate to the pricing page and compare the Free and Pro plans"
-```
-
-**With background — aurora gradient:**
-
-```
-npx screencli record https://myapp.com -p "Open settings and toggle dark mode" --background aurora
 ```
 
 **With auth — login to a private app first:**
@@ -153,13 +163,13 @@ After a recording uploads, the CLI shows credits used and remaining.
 
 All recordings get automatic post-processing:
 
-- **Gradient background** — 6 presets: `aurora`, `sunset`, `ocean`, `lavender`, `mint`, `ember`
+- **Gradient background** — automatically selected (override with `--background <name>`)
 - **Auto-trim** — removes idle time between actions
 - **Auto-zoom** — zooms into the active area during interactions
 - **Click highlights** — visual pulse on each click
 - **Cursor trail** — smooth cursor movement overlay
 
-Toggle effects off with `--no-zoom`, `--no-highlight`, `--no-cursor`. Default background is `aurora`.
+Toggle effects off with `--no-zoom`, `--no-highlight`, `--no-cursor`, `--background none`.
 
 See [references/effects.md](references/effects.md) for gradient colors and the full effects pipeline.
 

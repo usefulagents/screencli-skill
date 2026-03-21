@@ -4,22 +4,22 @@
 
 Applied around the browser recording with configurable padding and corner radius.
 
-| Gradient | Colors | Character |
-|----------|--------|-----------|
-| `aurora` | Purple / Blue / Green | Northern Lights, organic flow |
-| `sunset` | Orange / Pink / Magenta | Warm evening glow |
-| `ocean` | Deep Blue / Teal / Cyan | Cool, watery depth |
-| `lavender` | Purple / Pink / Soft Blue | Soft, elegant |
-| `mint` | Green / Teal / Aqua | Fresh, clean |
-| `ember` | Red / Orange / Amber | Hot, glowing warmth |
+| Gradient | Character |
+|----------|-----------|
+| `midnight` | Dark, deep blue/purple tones |
+| `ember` | Hot, glowing warmth |
+| `forest` | Natural greens, earthy depth |
+| `nebula` | Cosmic purples and pinks |
+| `slate` | Cool, neutral grays |
+| `copper` | Warm metallic amber tones |
 
-Default gradient is `aurora`.
+A gradient is automatically selected if `--background` is not specified.
 
 ## Customization Flags
 
 | Flag | Default | Description |
 |------|---------|-------------|
-| `--background <name>` | `aurora` | Gradient preset or `none` |
+| `--background <name>` | auto | Override gradient preset, or `none` to disable |
 | `--no-background` | — | Disable background entirely |
 | `--padding <percent>` | `8` | Space between video and background edge (0-50%) |
 | `--corner-radius <px>` | `12` | Rounded corners on the video frame |
